@@ -1,9 +1,9 @@
 # HOOD RP
-
+ **This is a fork, check https://github.com/Rekington/HOOD-Roleplay-Framework for the original **
 The client side of **HOOD RP**, a roleplay framework for HOOD by Rekington. You need it to play on the HOOD RP server.
 Anybody aged **18 or older** can join at any time the server is up.
 
-Version: **0.3.1**. This is an open test: expect bugs, and please report them.
+Version: **0.3.2**. This is an open test: expect bugs, and please report them.
 
 ## Install
 

@@ -20,5 +20,7 @@ Adds client-side modules adapted from the listed FiveM resources so they sit on 
 
 Full jobs and heists will be configured after the holidays, I'll reach out to ask about matching `hood_rp_server` modules
 - Feature flags keep them off until the server enables them.*
+- Adding more guides for how to use each of the following parts that I've added
+- Added more optional ideas to the TODO.md
 
 All credit for the original framework goes to Rekington.
